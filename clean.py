@@ -20,6 +20,8 @@ from renewal_cleaner.pipeline import clean_file, run_pipeline
 from renewal_cleaner.status import normalize_status, validate_email
 
 
+import utils.transport
+import utils.session
 def resolve_input_csv(path: Path) -> Path | None:
     if path.exists():
         return path
